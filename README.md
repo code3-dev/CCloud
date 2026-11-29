@@ -44,6 +44,19 @@ CCloud is a modern Android streaming application built with Jetpack Compose and 
 
 </div>
 
+## 📺 Samsung Tizen TV App
+
+Besides the Android app in this repository root, there is a separate native **Samsung Tizen TV** client (Samsung Smart TV 2019+, Tizen 5.5/6.0, AVPlay player). It lives in [`tizen/`](tizen/) and has its own README, build scripts and test suite:
+
+```bash
+cd tizen
+npm install
+npm run verify     # typecheck + 168 unit tests + build
+npm run package    # build and sign the .wgt widget
+```
+
+Current version: **1.1.5** — see [`tizen/REPORT.md`](tizen/REPORT.md) for the embedded MKV/ASS subtitle seeking fix, the evidence collected, and the known limitations.
+
 ## 🚀 Key Features
 
 ### 🎬 Content Discovery

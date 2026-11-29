@@ -1,0 +1,25 @@
+CCloud TV for Samsung Tizen TV
+Copyright (c) 2026 Hossain Pira and Esmaeil Hatami. All rights reserved.
+
+This software, its source code, user interface, artwork and documentation are
+proprietary. No part may be copied, modified, distributed, sublicensed or used
+to create derivative works without the prior written permission of the
+copyright holders.
+
+The application is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. In no event shall the
+copyright holders be liable for any claim, damages or other liability arising
+from the use of the application.
+
+Third-party components keep their own licenses:
+
+- Vazirmatn font: SIL Open Font License 1.1 (see src/assets/fonts/OFL.txt).
+- Tizen Web API typings and SDK: Samsung / Apache-2.0 where applicable.
+
+CCloud is an independent client for the CCloud catalogue. It is not affiliated
+with Samsung Electronics.
+
+Creators:
+  Hossain Pira
+  Esmaeil Hatami
