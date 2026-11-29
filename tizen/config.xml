@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://ccloud.tv/app"
+        version="1.1.5"
+        viewmodes="maximized">
+
+  <tizen:application id="ccloudtv01.ccloud"
+                     package="ccloudtv01"
+                     required_version="6.0"/>
+
+  <content src="index.html"/>
+
+  <feature name="http://tizen.org/feature/screen.size.all"/>
+  <feature name="http://tizen.org/feature/network.internet"/>
+
+  <name>CCloud</name>
+  <description>CCloud is a native Samsung Tizen TV client for the CCloud streaming catalogue: movies, series, search, favourites, resume points and AVPlay playback.</description>
+  <author>Hossain Pira, Esmaeil Hatami</author>
+  <license>Proprietary. Copyright (c) 2026 Hossain Pira and Esmaeil Hatami. All rights reserved.</license>
+  <icon src="icon.png"/>
+
+  <!-- The catalogue, posters, and progressive HTTP streams live on remote hosts. -->
+  <access origin="*" subdomains="true"/>
+
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+  <tizen:privilege name="http://tizen.org/privilege/avplay"/>
+
+  <tizen:profile name="tv-samsung"/>
+
+  <tizen:setting screen-orientation="landscape"
+                 context-menu="disable"
+                 background-support="disable"
+                 encryption="disable"
+                 install-location="auto"
+                 hwkey-event="enable"/>
+</widget>

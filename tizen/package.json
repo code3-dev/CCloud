@@ -1,0 +1,27 @@
+{
+  "name": "ccloud-tizen",
+  "version": "1.1.5",
+  "private": true,
+  "description": "CCloud streaming client for Samsung Tizen TV, by Esmaeil Hatami and Hossain Pira.",
+  "author": "Esmaeil Hatami, Hossain Pira",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "test:integration": "node --import tsx tests/integration.live.ts",
+    "verify": "npm run typecheck && npm test && npm run build",
+    "serve": "node scripts/serve.mjs",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1",
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/deploy.ps1",
+    "check:env": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check-environment.ps1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "esbuild": "^0.24.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
