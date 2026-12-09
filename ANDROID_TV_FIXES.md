@@ -1,17 +1,11 @@
 # Android TV remote and APK build
 
-This branch contains Android TV navigation and player remote-control improvements.
+This branch is the Android TV test branch. It preserves the original master branch.
 
-## Changes
-- Search screen requests initial focus only on Android TV.
-- Search results and country items expose visible D-pad focus.
-- Search requests are cancelled when the query changes; stale results do not replace newer results.
-- Player controls support configurable left/right seeking while the overlay is hidden.
-- Player overlay has dedicated rewind, play/pause, and forward controls.
-- Player overlay remains visible longer on TV and keeps focus on its controls.
-- Existing track selection dialog provides audio-track and subtitle selection.
+## Included
+- A GitHub Actions workflow to build the universal debug APK.
+- A manual build option under Actions.
+- Android SDK 36 and Java 17 setup.
 
-## Build APK
-The GitHub Actions workflow named "Build Android TV APK" builds a universal debug APK on pushes and can also be started manually from the Actions tab.
-
-Download the "CCloud-AndroidTV-debug-apk" artifact from a successful workflow run. Debug APKs are installable for testing; they are not Play Store release builds.
+## APK
+After a successful run, download the artifact named CCloud-AndroidTV-debug-apk from the workflow run. This is a debug APK for sideload testing, not a Play Store-signed release.
